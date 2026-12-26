@@ -20,13 +20,13 @@ let game = new Phaser.Game(config);
 
 // load images, sprites, sounds, etc.
 function preload() {
-    this.load.image("background", "assets/background.png");
-    this.load.image("column", "assets/column.png");
-    this.load.image("seed", "assets/seed.png");
-    this.load.image("bird", "assets/bird.png");
-    this.load.audio("collect", "assets/audio/collectSound.mp3");
-    this.load.audio("failure", "assets/audio/failureSound.mp3");
-    this.load.audio("wings", "assets/audio/wingsSound.mp3");
+    this.load.image("background", "./assets/background.png");
+    this.load.image("column", "./assets/column.png");
+    this.load.image("seed", "./assets/seed.png");
+    this.load.image("bird", "./assets/bird.png");
+    this.load.audio("collect", "./assets/audio/collectSound.mp3");
+    this.load.audio("failure", "./assets/audio/failureSound.mp3");
+    this.load.audio("wings", "./assets/audio/wingsSound.mp3");
 }
 
 let bird;
